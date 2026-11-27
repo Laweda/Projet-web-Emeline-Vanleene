@@ -28,7 +28,7 @@ class Evenement { // notre classe, on définie notre objet
     <div>
       <li class="carte">
         <h3>${this.titre}</h3>
-        <img ${this.image}>
+        <img class="image-carte" /assets/images/${this.image}>
         <p class="jour">${this.jour}</p> 
         <p class="heureDebut">${this.heureDebut}</p>
         <p class="duree">${this.duree}</p>

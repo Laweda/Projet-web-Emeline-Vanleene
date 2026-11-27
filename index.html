@@ -1,23 +1,59 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nom du festival</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header>
-    <h1>Nom du festival</h1>
+    <nav class="navbar" aria-label="Navigation principale">
+      <a href="#" class="logo">
+        <img></img>
+      </a>
+      <!-- <h1>Frometon'Festival</h1> -->
+      <ul class="nav-links">
+        <div class="left-nav">
+          <li><a href="#billeterie">Billeterie</a></li></div>
+          <li><a href="#jeux">Jeux</a></li>
+        </div>
+        <div class="right-nav">
+          <li><a href="#contact">Contact</a></li>
+        </div>
+      </ul>
+    </nav>
   </header>
 
   <main>
+    <section class="hero">
+      <div class="carousel">
+        <div class="carousel-track">
+          <img src="image1.jpg" alt="Slide 1">
+          <img src="image2.jpg" alt="Slide 2">
+          <img src="image3.jpg" alt="Slide 3">
+        </div>
+        <button class="precedent" aria-label="Précédent">‹</button>
+        <button class="suivant" aria-label="Suivant">›</button>
+      </div>
+    </section>
+
     <h2>Programme</h2>
+    <li class="bouton-filtre">
+      <button>TOUS</button>
+      <button>VEN. 21/05</button>
+      <button>SAM. 22/05</button>
+      <button>DIM. 23/05</button>
+    </li>
     <ul id="programme"></ul>
   </main>
+
 
   <script src="js/Evenement.js"></script>
   <script src="data/evenements.js"></script>
   <script src="js/main.js"></script>
 </body>
+
 </html>
