@@ -41,8 +41,7 @@ Une ligne par séance. L'historique Git dit *qui* a fait *quoi* ; le journal dit
 | 1      | Création des cartes avec les évènements|               |
 16       | Finalisation du système de filtrage|
 
+| Colonne 1 | Colonne 2 | Colonne 3
+|--------|-----------------|---------------|
+| Case 1      | Case 2 | Case 3              |
 
-Colonne 1  | Colonne 2
------------+----------
-Case 1     | Case 2
-Case 3     | Case 4
